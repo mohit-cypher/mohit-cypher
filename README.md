@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Mohit Rathore 👋
 
-<!--
-**mohit-cypher/mohit-cypher** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Independent Developer | AI Enthusiast | Cybersecurity Explorer
 
-Here are some ideas to get you started:
+I'm an aspiring technology professional interested in building practical software solutions and exploring emerging technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning, experimenting, and developing applications that solve real-world problems.
+
+## 🚀 Areas of Interest
+
+- Artificial Intelligence & Generative AI
+- Software Engineering & Web Development
+- Cybersecurity & Security Architecture
+- Cloud Computing & DevSecOps
+- Automation & Intelligent Applications
+
+## 💻 Projects
+
+### Attendance Management Web App
+A web-based application designed to simplify attendance tracking and management.
+
+More projects and details coming soon!
+
+## 🌱 Currently Exploring
+
+- AI-assisted software development
+- Modern web technologies
+- Cloud infrastructure and security
+- Secure application architecture
+
+## 🎯 My Mission
+
+To continuously learn, build useful applications, contribute to open-source projects, and develop expertise in emerging technologies.
+
+**Learn. Build. Secure. Innovate.**
