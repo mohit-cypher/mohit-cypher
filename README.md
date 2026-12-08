@@ -1,35 +1,28 @@
 # Hi, I'm Mohit Rathore 👋
 
-### Independent Developer | AI Enthusiast | Cybersecurity Explorer
+Engineer turned developer — I build practical web apps that solve everyday problems, with a focus on clean UI and simple, reliable backends.
 
-I'm an aspiring technology professional interested in building practical software solutions and exploring emerging technologies.
+🎓 B.Tech, Mechanical Engineering · 📍 Delhi, India · 🌱 Currently building **[Attendly](https://github.com/mohit-cypher/Attendly)**
 
-I enjoy learning, experimenting, and developing applications that solve real-world problems.
+## 🛠️ Tech I work with
 
-## 🚀 Areas of Interest
+**Frontend:** HTML · CSS · JavaScript · Progressive Web Apps (PWA)  
+**Backend:** Supabase · PostgreSQL · TypeScript (Edge Functions)  
+**Tools:** Git & GitHub · AI-assisted development
 
-- Artificial Intelligence & Generative AI
-- Software Engineering & Web Development
-- Cybersecurity & Security Architecture
-- Cloud Computing & DevSecOps
-- Automation & Intelligent Applications
+## 💻 Featured Project
 
-## 💻 Projects
+### [Attendly](https://github.com/mohit-cypher/Attendly)
+A modern attendance platform for small teams — multi-admin support, a clean light-themed UI, and a Supabase backend with a PostgreSQL schema and a serverless `mark-attendance` edge function.
 
-### Attendance Management Web App
-A web-based application designed to simplify attendance tracking and management.
+*Status: in active development.*
 
-More projects and details coming soon!
+## 🎯 What I'm learning next
 
-## 🌱 Currently Exploring
+- Authentication & role-based access
+- Dashboards and reporting
+- Deploying full-stack apps to production
 
-- AI-assisted software development
-- Modern web technologies
-- Cloud infrastructure and security
-- Secure application architecture
+---
 
-## 🎯 My Mission
-
-To continuously learn, build useful applications, contribute to open-source projects, and develop expertise in emerging technologies.
-
-**Learn. Build. Secure. Innovate.**
+⭐ Feel free to explore my repositories — feedback is always welcome!
